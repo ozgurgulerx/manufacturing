@@ -1,0 +1,96 @@
+:root {
+  --manufacturing-ink: #153248;
+  --manufacturing-panel: #f3f6f8;
+  --manufacturing-panel-dark: #1f2730;
+  --manufacturing-accent: #f4a300;
+  --manufacturing-border: rgba(21, 50, 72, 0.12);
+}
+
+.hero {
+  padding: 1.6rem;
+  border: 1px solid var(--manufacturing-border);
+  border-radius: 1rem;
+  background:
+    radial-gradient(circle at top right, rgba(244, 163, 0, 0.16), transparent 30%),
+    linear-gradient(135deg, rgba(21, 50, 72, 0.06), rgba(21, 50, 72, 0.02));
+  margin-bottom: 1.5rem;
+}
+
+[data-md-color-scheme="slate"] .hero {
+  border-color: rgba(255, 255, 255, 0.08);
+  background:
+    radial-gradient(circle at top right, rgba(244, 163, 0, 0.18), transparent 30%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.02));
+}
+
+.hero h1,
+.hero h2,
+.hero p:last-child {
+  margin-bottom: 0;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin: 1.25rem 0;
+}
+
+.card {
+  padding: 1rem;
+  border-radius: 0.9rem;
+  border: 1px solid var(--manufacturing-border);
+  background: var(--manufacturing-panel);
+}
+
+[data-md-color-scheme="slate"] .card {
+  border-color: rgba(255, 255, 255, 0.08);
+  background: var(--manufacturing-panel-dark);
+}
+
+.metric-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 0.8rem;
+  margin: 1.2rem 0 1.6rem;
+}
+
+.metric {
+  padding: 0.9rem 1rem;
+  border-left: 4px solid var(--manufacturing-accent);
+  border-radius: 0.6rem;
+  background: rgba(21, 50, 72, 0.05);
+}
+
+[data-md-color-scheme="slate"] .metric {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.metric strong {
+  display: block;
+  font-size: 1.2rem;
+}
+
+.tag {
+  display: inline-block;
+  padding: 0.15rem 0.5rem;
+  margin-right: 0.35rem;
+  margin-bottom: 0.35rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  background: rgba(244, 163, 0, 0.14);
+  border: 1px solid rgba(244, 163, 0, 0.24);
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.75rem;
+  color: #6b7b88;
+}
+
+[data-md-color-scheme="slate"] .eyebrow {
+  color: #b4c0ca;
+}
